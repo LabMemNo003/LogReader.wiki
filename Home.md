@@ -19,6 +19,27 @@ Search "Log Reader" in [Firefox Add-ons](https://addons.mozilla.org/en-US/firefo
 > 3. Click **Load Temporary Add-on** and select any file in **Log Reader**'s directory.  
 >    The extension will now be installed, and will stay until you restart Firefox.
 
+## Shortcut
+| Shortcut     | Description                                                  |
+|:------------:|:------------------------------------------------------------:|
+| Ctrl+Shift+F | Switch between original page and processed page. (If the rules haven't triggered, it will automatically trigger the rules at the first time.)
+
+> ### Shortcut not available on Chrome
+> This issue can usually happen on Chrome with developer mode. The solution is:
+> 1. Navigate to `chrome://extensions/shortcuts` in your browser.
+> 2. Manually set the shortcut for **Log Reader**.
+
+## Rules
+
+There are two types of rules in **Log Reader**:
+1. **Highlight rules**:  
+   Use the given `pattern` to search the matched strings in text, then highlight them with given `color`.  
+   If a `hint` is provided, it will show a message near the cursor when you put the cursor on the highlight string.  
+   If a `link` is provided, it will attach a link to the highlight string.
+2. **Collapse/expand rules**:  
+   Use the given `start pattern` and `end pattern` to search the pairs of matched strings in text, then highlight them with given `color`, and collpase the content between each pair of matched strings. If you want to expand the collpased content, just double click the highlighted matched strings.  
+   If a `hint` is provided, it will show a message near the cursor when you put the cursor on the highlight string.
+
 ## Settings
 1. [Color Value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
 2. [Regular Expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
